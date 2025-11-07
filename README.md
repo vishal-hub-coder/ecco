@@ -1,3 +1,47 @@
+
+
+
+                        User: register , login 
+
+                        admin : register , login
+
+                        email: veriffication (user,admin,(otp)),
+
+                        products: CURD: create , update delete ,
+
+                        addtocart : done,
+                        wishlist:done,
+
+                        contact: done,
+
+                        you profile done (email,password,name),
+
+                        payment : done (on stripe),
+                        
+                        AdminDashboard : Done {
+                            
+                                    Total Earning ,
+                                    Total Orders,
+                                    Analytics,
+                                    Manage Orders,
+                                    All Products (CURD),
+
+                            
+                                    payment status (Pending...),
+                                    Searching filter (pending...)
+                        
+                            
+
+                        }
+
+
+
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
